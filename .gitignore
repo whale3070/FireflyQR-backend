@@ -1,0 +1,35 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+*.env
+env.txt
+
+# Go build outputs
+/main
+/whale-vault-backend
+/test-build
+*.exe
+*.test
+
+# Python
+venv/
+.venv/
+my_project_venv/
+__pycache__/
+*.py[cod]
+*.so
+
+# Logs and local data
+*.log
+backend.log
+faucethub/server/faucet.db
+
+# GeoIP / IP DB (download locally or via CI)
+GeoLite2-City.mmdb
+qqwry.dat
+
+# OS / editor
+__MACOSX/
+.DS_Store
+.idea/
